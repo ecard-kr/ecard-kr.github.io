@@ -48,6 +48,45 @@
         .hs-interactive:active {
             background-color: rgba(49, 130, 246, 0.16);
         }
+        .card-actions {
+            width: 100%;
+            margin-top: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-save-vcard {
+            width: 100%;
+            min-height: 50px;
+            padding: 13px 18px;
+            border-radius: 14px;
+            background: #3182F6;
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 8px 24px rgba(49, 130, 246, 0.28);
+            transition: background-color 0.15s ease, transform 0.12s ease;
+        }
+        .btn-save-vcard:hover {
+            background: #2272EB;
+        }
+        .btn-save-vcard:active {
+            background: #1B64DA;
+            transform: scale(0.985);
+        }
+        .card-action-hint {
+            font-size: 12px;
+            color: #9BA3B0;
+            text-align: center;
+            line-height: 1.45;
+        }
     </style>
 </head>
 <body>
@@ -61,6 +100,18 @@
             <a href="https://map.naver.com/p/search/%EA%B2%BD%EB%82%A8%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EC%A3%BC%EC%B4%8C%EB%A9%B4%20%EA%B3%A8%EB%93%A0%EB%A3%A8%ED%8A%B8%EB%A1%9C%2080-60" target="_blank" rel="noopener" class="hs-area hs-interactive" style="left:3%;top:83%;width:62%;height:15%;" title="오시는 길 지도 보기"></a>
             <a href="https://www.hurom.co.kr" target="_blank" rel="noopener" class="hs-area hs-interactive" style="left:65%;top:83%;width:32%;height:15%;" title="공식 홈페이지 이동"></a>
         
+        </div>
+        <div class="card-actions">
+            <a href="contact.vcf" download="hurom_jeong.vcf" class="btn-save-vcard" id="btnSaveVcard">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="8.5" cy="7" r="4"></circle>
+                    <line x1="20" y1="8" x2="20" y2="14"></line>
+                    <line x1="23" y1="11" x2="17" y2="11"></line>
+                </svg>
+                <span>연락처에 명함 저장</span>
+            </a>
+            <p class="card-action-hint">전화번호·명함 이미지·전자명함 주소가 연락처에 함께 저장됩니다</p>
         </div>
     </main>
 </body>
